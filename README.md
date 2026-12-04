@@ -4,7 +4,9 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/ItzSudhan/tiny-checkers-bitboard-engine/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/ItzSudhan/tiny-checkers-bitboard-engine/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A checkers (English draughts) engine in under 4 KB of Python: bitboard move generation, PVS alpha-beta with a transposition table, killers and history, forced-capture extension, and a node budget (never a clock) so every replay is identical.
+A checkers (English draughts) engine in under 4 KB of Python: bitboard move generation, PVS alpha-beta with a transposition table, killers, history and late-move reductions, forced-capture extension, and a node budget (never a clock) so every replay is identical.
+
+The evaluation is material plus piece-square values fitted to game results (logistic regression over recorded games), with a trade bonus and a 40-ply no-capture fade.
 
 ## Run it
 
